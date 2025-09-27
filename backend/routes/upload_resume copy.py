@@ -355,10 +355,10 @@
 
 
 from fastapi import APIRouter, File, UploadFile, HTTPException, Form, Depends
-from backend.database.db import * 
+from database.db import * 
 import uuid
 from datetime import datetime
-from backend.database.auth import get_current_user
+from database.auth import get_current_user
 from typing import List
 import openai
 from pinecone import Pinecone, ServerlessSpec
